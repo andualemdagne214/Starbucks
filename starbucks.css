@@ -1,0 +1,131 @@
+
+body {
+    background-color: #f7f5ef;
+    color: #1e3932;
+    font-family: Arial, sans-serif;
+}
+
+.navbar {
+    background-color: #ffffff;
+}
+
+.navbar-brand {
+    color: #006241;
+    font-size: 26px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.nav-link {
+    color: #1e3932;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+.nav-link:hover {
+    color: #00845a;
+}
+
+.hero {
+    background: linear-gradient(120deg, #123d32, #006241);
+    border-radius: 25px;
+    padding: 75px 45px;
+    color: white;
+    box-shadow: 0 12px 30px rgba(0, 50, 35, 0.15);
+}
+
+.hero h1 {
+    color: #ffffff;
+    font-size: 52px;
+    font-weight: bold;
+    line-height: 1.15;
+}
+
+.hero p {
+    line-height: 1.8;
+}
+
+.hero img {
+    max-height: 350px;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.btn-coffee {
+    background-color: #d4e9df;
+    color: #064b36;
+    border-radius: 30px;
+    padding: 12px 28px;
+    font-weight: bold;
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.btn-coffee:hover {
+    background-color: #ffffff;
+    color: #006241;
+    transform: translateY(-3px);
+}
+
+.section-title {
+    color: #006241;
+    font-weight: bold;
+}
+
+.coffee-card {
+    background-color: #ffffff;
+    border: none;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.06);
+    transition: all 0.3s ease;
+}
+
+.coffee-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.12);
+}
+
+.coffee-card img {
+    height: 235px;
+    object-fit: cover;
+}
+
+.coffee-card h5 {
+    color: #006241;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.coffee-card p {
+    line-height: 1.7;
+}
+
+.about-section {
+    background-color: #e7eee8;
+    border-radius: 20px;
+    padding: 55px 25px;
+}
+
+.contact-section {
+    background: linear-gradient(120deg, #dcebe1, #f0eee4);
+    border-radius: 20px;
+    padding: 50px 25px;
+}
+
+footer {
+    background-color: #123d32;
+    color: white;
+}
+
+@media (max-width: 768px) {
+    .hero {
+    padding: 45px 25px;
+    }
+
+    .hero h1 {
+    font-size: 38px;
+    }
+}
